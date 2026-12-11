@@ -1,0 +1,624 @@
+# Copyright (C) 2026 Exero Estudios
+# This file is distributed under the GPLv2 or later.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exero Backup & Restore PRO 1.3.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/exero-backup-restore-pro\n"
+"POT-Creation-Date: 2026-12-10 00:16+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: exero-backup-restore-pro\n"
+
+#: includes/class-exero-bkr-admin.php:55 includes/class-exero-bkr-admin.php:153 includes/class-exero-bkr-admin.php:192
+msgid "Exero Backup & Restore PRO"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:56
+msgid "Exero Backup"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:72
+msgid "Backup & restore"
+msgstr ""
+
+#. translators: %s: elapsed time, for example "0:42"
+#: includes/class-exero-bkr-admin.php:97
+#, php-format
+msgid "Preparing the backup… %s"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:98
+msgid "First the database and the file list are prepared; then the download starts on its own. Do not close or reload this tab until it starts."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:99
+msgid "The download has started. Follow its progress in your browser downloads. You can keep working or close this tab: the download continues."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:100
+msgid "Still preparing. Large sites can take a few minutes; please wait."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:101
+msgid "Choose a backup file (.exero) first."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:102 includes/class-exero-bkr-upload.php:75
+msgid "Choose a backup file with the .exero extension."
+msgstr ""
+
+#. translators: 1: percentage, 2: uploaded size, 3: total size
+#: includes/class-exero-bkr-admin.php:104
+#, php-format
+msgid "Uploading… %1$s%% (%2$s of %3$s)"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:105
+msgid "Checking the backup file…"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:106
+msgid "It stopped because of an error:"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:107
+msgid "The server did not answer. Check your connection and try again."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:108
+msgid "Delete this backup from the server? Your own copies are not affected."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:109
+msgid "Cancel the restore? The site stays exactly as it was."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:110
+msgid "Starting the restore…"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:111
+msgid "Site"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:112
+msgid "Address"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:113
+msgid "Backup date"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:114
+msgid "Content"
+msgstr ""
+
+#. translators: 1: number of tables, 2: number of files
+#: includes/class-exero-bkr-admin.php:116
+#, php-format
+msgid "%1$s database tables and %2$s files"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:117 includes/class-exero-bkr-admin.php:295
+msgid "Size"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:118
+msgid "WordPress"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-exero-bkr-admin.php:153
+#, php-format
+msgid "Finding %s useful?"
+msgstr ""
+
+#. translators: %s: five stars
+#: includes/class-exero-bkr-admin.php:158
+#, php-format
+msgid "Help us with a %s rating on WordPress.org"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:160
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:195 includes/class-exero-bkr-export.php:35 includes/class-exero-bkr-restore.php:70
+msgid "Multisite networks are not supported yet."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:199
+msgid "This server needs 64-bit PHP with the zlib extension to make backups. Ask your hosting provider."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:204 includes/class-exero-bkr-restore.php:566
+msgid "Restore completed."
+msgstr ""
+
+#. translators: %s: address of the site the backup came from
+#: includes/class-exero-bkr-admin.php:208
+#, php-format
+msgid "This site now has the content of the backup of %s."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:218
+msgid "There is a restore that did not finish."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:219
+msgid "The site keeps working as before. You can continue it or cancel it."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:221
+msgid "Continue"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:222 includes/class-exero-bkr-admin.php:352
+msgid "Cancel restore"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:227
+msgid "Back up"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:228
+msgid "Database, media, themes and plugins in a single .exero file, straight to your computer. Nothing is stored on the server."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:236
+msgid "Download backup"
+msgstr ""
+
+#. translators: %s: size, for example "24 MB"
+#: includes/class-exero-bkr-admin.php:252
+#, php-format
+msgid "Database: about %s"
+msgstr ""
+
+#. translators: 1: date and time, 2: file size
+#: includes/class-exero-bkr-admin.php:261
+#, php-format
+msgid "Last backup: %1$s · %2$s"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:273
+msgid "Restore"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:274
+msgid "Replaces this whole site (content, users, settings, media, themes and plugins) with a backup made with this plugin, from this site or from another one."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:281
+msgid "From your computer"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:284
+msgid "Upload and check"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:289
+msgid "Backups on the server"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:294
+msgid "File"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:296
+msgid "Uploaded"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:307
+msgid "Check and restore"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:308
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: folder path
+#: includes/class-exero-bkr-admin.php:318
+#, php-format
+msgid "There are no backups in the %s folder. You can upload one from your computer above, or copy it there by FTP (see the guide below)."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:322
+msgid "Refresh list"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:326
+msgid "Check before restoring"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:330
+msgid "Everything on this site will be replaced by the backup: content, users, passwords, settings, media, themes and plugins. This cannot be undone once it finishes."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:331
+msgid "The site ends up exactly as the backup: plugins, themes, media and other files that are on this site but not in the backup are deleted."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:332
+msgid "When it ends you will have to log in again with the username and password of the restored site."
+msgstr ""
+
+#. translators: %s: word to type, for example RESTORE
+#: includes/class-exero-bkr-admin.php:336
+#, php-format
+msgid "To continue, type %s:"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:342
+msgid "Restore now"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:343
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:348
+msgid "Restoring…"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:351
+msgid "Do not close this tab. If it gets interrupted, come back to this page: you can continue or cancel, and the site stays as it was until the last moment."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:356
+msgid "Restore completed"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:357
+msgid "Log in again with the username and password of the restored site. The backup file was deleted from the server."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:359
+msgid "Log in"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:366
+msgid "Quick guide"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:368
+msgid "Make a backup"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:370
+msgid "Press \"Download backup\"."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:371
+msgid "Wait a few seconds: the download starts on its own and appears in your browser downloads."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:372
+msgid "Keep the .exero file in a safe place (an external drive, your cloud storage…). It holds the whole site, including users."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:375
+msgid "Restore from your computer"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:377
+msgid "If the site is new, install WordPress first and then this plugin."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:378
+msgid "In \"Restore\", choose the .exero file and press \"Upload and check\". It uploads in small pieces, so the size of the file does not matter."
+msgstr ""
+
+#. translators: %s: confirmation word
+#: includes/class-exero-bkr-admin.php:382
+#, php-format
+msgid "Check the details shown, type %s and press \"Restore now\"."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:385
+msgid "Do not close the tab until it finishes. Then log in with the username and password of the restored site."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:388
+msgid "Restore by uploading the file by FTP (ideal for very large sites)"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:390
+msgid "Connect to your hosting by FTP or SFTP (for example with FileZilla) or open the file manager of your hosting panel."
+msgstr ""
+
+#. translators: %s: folder path
+#: includes/class-exero-bkr-admin.php:394
+#, php-format
+msgid "Copy the .exero file into the %s folder (it is created when this page opens)."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:397
+msgid "Come back here and press \"Refresh list\": the file appears under \"Backups on the server\"."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:398
+msgid "Press \"Check and restore\" and follow the same steps."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:401
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:403
+msgid "Moving to another domain is automatic: the old addresses are replaced with the ones of this site."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:404
+msgid "Nothing changes until the very end: if the restore stops halfway or you cancel it, the site stays as it was."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:405
+msgid "A restore leaves the site exactly as the backup: files that are not in the backup are removed. Caches, logs and backups made by other plugins are left alone."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:406
+msgid "The backup file uploaded to the server is deleted automatically when the restore finishes. Unfinished uploads are deleted after one day."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:407
+msgid "Not included in the backup: caches, backups made by other plugins, logs and the WordPress core files (they come with the WordPress installed at the destination)."
+msgstr ""
+
+#: includes/class-exero-bkr-admin.php:408
+msgid "Backups are not encrypted: do not share them, because they contain all the data of the site."
+msgstr ""
+
+#. translators: %s: link to Exero Estudios
+#: includes/class-exero-bkr-admin.php:418
+#, php-format
+msgid "Exero Backup & Restore PRO is professional and 100%% free: no paid versions and no ads. Made by %s."
+msgstr ""
+
+#: includes/class-exero-bkr-export.php:30 includes/class-exero-bkr-restore.php:88 includes/class-exero-bkr-upload.php:45
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-exero-bkr-export.php:38
+msgid "This server needs 64-bit PHP with the zlib extension to make backups."
+msgstr ""
+
+#: includes/class-exero-bkr-export.php:50
+msgid "The server did not allow PHP to create a temporary stream. Ask your hosting provider to check the PHP temporary folder."
+msgstr ""
+
+#: includes/class-exero-bkr-export.php:57
+msgid "The database could not be read. Nothing was downloaded. Please try again in a few minutes."
+msgstr ""
+
+#: includes/class-exero-bkr-format.php:97
+msgid "The backup file could not be opened."
+msgstr ""
+
+#: includes/class-exero-bkr-format.php:102
+msgid "This is not an Exero backup file (.exero)."
+msgstr ""
+
+#: includes/class-exero-bkr-format.php:107
+msgid "This backup was made with a newer version of the plugin. Update Exero Backup & Restore PRO and try again."
+msgstr ""
+
+#: includes/class-exero-bkr-format.php:164 includes/class-exero-bkr-restore.php:362 includes/class-exero-bkr-restore.php:666
+msgid "The backup file is incomplete or damaged (it may not have finished downloading or uploading)."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:73
+msgid "This server needs 64-bit PHP with the zlib extension to restore backups."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:76
+msgid "This site is set up not to allow changes to its plugins and themes (DISALLOW_FILE_MODS), so a backup cannot be restored here."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:104 includes/class-exero-bkr-restore.php:127
+msgid "The backup file was not found on the server."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:124
+msgid "Type the confirmation word to continue."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:130
+msgid "There is another restore in progress. Continue it or cancel it first."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:134
+msgid "The temporary files of the previous restore are still being deleted. Try again in a minute."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:221
+msgid "The uploads folder is not writable, so the backup cannot be restored. Check its permissions."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:243
+msgid "There is no restore in progress."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:278
+msgid "Unexpected error:"
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:327
+msgid "This backup is being restored right now."
+msgstr ""
+
+#. translators: Word the user must type to confirm a restore. Keep it short, in capital letters.
+#: includes/class-exero-bkr-restore.php:346
+msgid "RESTORE"
+msgstr ""
+
+#. translators: 1: space needed, 2: free space
+#: includes/class-exero-bkr-restore.php:370
+#, php-format
+msgid "There is not enough free space on the server: about %1$s are needed and only %2$s are free."
+msgstr ""
+
+#. translators: 1: WordPress version of the backup, 2: WordPress version of this site
+#: includes/class-exero-bkr-restore.php:379
+#, php-format
+msgid "The backup comes from WordPress %1$s and this site has WordPress %2$s. Update WordPress here first to avoid problems."
+msgstr ""
+
+#. translators: 1: address of the backup, 2: address of this site
+#: includes/class-exero-bkr-restore.php:389
+#, php-format
+msgid "The site will move from %1$s to %2$s: the addresses are updated automatically."
+msgstr ""
+
+#. translators: 1: files done, 2: total files
+#: includes/class-exero-bkr-restore.php:544
+#, php-format
+msgid "Unpacking files: %1$s of %2$s"
+msgstr ""
+
+#. translators: %s: number of rows
+#: includes/class-exero-bkr-restore.php:549
+#, php-format
+msgid "Loading the database: %s rows"
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:553
+msgid "Removing the files that are not in the backup…"
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:557
+msgid "Putting the files in place…"
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:561
+msgid "Switching to the restored database…"
+msgstr ""
+
+#. translators: %s: number of files
+#: includes/class-exero-bkr-restore.php:591
+#, php-format
+msgid "%s file that is not in the backup could not be removed from this site."
+msgid_plural "%s files that are not in the backup could not be removed from this site."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of files
+#: includes/class-exero-bkr-restore.php:595
+#, php-format
+msgid "%s file could not be written (check the folder permissions)."
+msgid_plural "%s files could not be written (check the folder permissions)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rows
+#: includes/class-exero-bkr-restore.php:599
+#, php-format
+msgid "%s database row could not be loaded."
+msgid_plural "%s database rows could not be loaded."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: error message from the server
+#: includes/class-exero-bkr-restore.php:603
+#, php-format
+msgid "First error: %s"
+msgstr ""
+
+#. translators: %s: number of files
+#: includes/class-exero-bkr-restore.php:607
+#, php-format
+msgid "%s file that was on this site and is not in the backup was removed."
+msgid_plural "%s files that were on this site and are not in the backup were removed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-exero-bkr-restore.php:670 includes/class-exero-bkr-restore.php:873
+msgid "The backup file is no longer on the server."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:709
+msgid "The temporary folder inside uploads could not be created. Check the folder permissions."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:713
+msgid "The temporary folder inside uploads is not writable. Check the folder permissions."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:726
+msgid "The server ran out of disk space while unpacking the backup."
+msgstr ""
+
+#. translators: %s: file path
+#: includes/class-exero-bkr-restore.php:749
+#, php-format
+msgid "The backup file is damaged: %s does not match. The site was not changed."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:869
+msgid "The database inside the backup is damaged. The site was not changed."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:966 includes/class-exero-bkr-restore.php:1494
+msgid "The database could not be loaded from the backup. The site was not changed."
+msgstr ""
+
+#. translators: %s: table name
+#: includes/class-exero-bkr-restore.php:1022
+#, php-format
+msgid "The table %s cannot be restored here: with the table prefix of this site its name would be longer than the database allows. The site was not changed."
+msgstr ""
+
+#. translators: 1: table name, 2: error message from the database
+#: includes/class-exero-bkr-restore.php:1044
+#, php-format
+msgid "The table %1$s could not be created (%2$s). The site was not changed."
+msgstr ""
+
+#: includes/class-exero-bkr-restore.php:1116
+msgid "Site under maintenance. Please come back in a few minutes."
+msgstr ""
+
+#. translators: %s: error message from the database
+#: includes/class-exero-bkr-restore.php:1491
+#, php-format
+msgid "The database could not be switched (%s). The site was put back as it was."
+msgstr ""
+
+#: includes/class-exero-bkr-upload.php:78
+msgid "The chosen file is empty or too small to be a backup."
+msgstr ""
+
+#: includes/class-exero-bkr-upload.php:81
+msgid "The uploads folder is not writable, so the backup cannot be uploaded. Check its permissions."
+msgstr ""
+
+#. translators: %s: free space
+#: includes/class-exero-bkr-upload.php:88
+#, php-format
+msgid "There is not enough free space on the server to upload and restore this backup (free: %s)."
+msgstr ""
+
+#: includes/class-exero-bkr-upload.php:114
+msgid "The upload was interrupted. Choose the file and try again."
+msgstr ""
+
+#: includes/class-exero-bkr-upload.php:125
+msgid "The server rejected a piece of the upload. Try again; if it keeps failing, upload the file by FTP."
+msgstr ""
+
+#: includes/class-exero-bkr-upload.php:134
+msgid "The server ran out of disk space while receiving the backup."
+msgstr ""
+
+#. Plugin header
+msgid "Back up your whole site (database, media, themes and plugins) in one click, and restore it on the same site or a new one. Nothing else needed. 100% free, with no ads."
+msgstr ""
+
+#. Plugin header
+msgid "Exero Estudios"
+msgstr ""
